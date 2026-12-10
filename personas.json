@@ -90,6 +90,51 @@
     "device": {"name": "Pixel 8, Android 15", "profile": "pixel_8", "android_api": 35, "font_scale": 1.0, "theme": "dark"}
   },
   {
+    "id": "priya",
+    "platform": "android",
+    "profile": "College student, 19, from Delhi, types in Hinglish, impatient, switches apps often.",
+    "goal": "Sign up, call qa_target, leave the app in the middle of the call and come back to it.",
+    "locale": "en-IN",
+    "geo": [28.6139, 77.209],
+    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.0, "theme": "dark"}
+  },
+  {
+    "id": "arun",
+    "platform": "android",
+    "profile": "Auto driver, 38, from Chennai, reads Tamil, old phone, patchy mobile data.",
+    "goal": "Sign up and call qa_target on a bad connection, and judge whether the app explains what is happening.",
+    "locale": "ta-IN",
+    "geo": [13.0827, 80.2707],
+    "device": {"name": "Small phone, Android 10", "profile": "Nexus 5X", "android_api": 29, "font_scale": 1.15, "theme": "light", "network": "flaky"}
+  },
+  {
+    "id": "sneha",
+    "platform": "android",
+    "profile": "Bank clerk, 31, from Kolkata, reads Bengali, careful, checks every label.",
+    "goal": "Sign up, open every tab and the profile sheet, and check that every label fits and makes sense.",
+    "locale": "bn-IN",
+    "geo": [22.5726, 88.3639],
+    "device": {"name": "Pixel 5, Android 12", "profile": "pixel_5", "android_api": 31, "font_scale": 1.0, "theme": "dark"}
+  },
+  {
+    "id": "vikram",
+    "platform": "android",
+    "profile": "Security-minded engineer, 42, from Bengaluru, denies every permission (microphone, notifications, Bluetooth, battery).",
+    "goal": "Deny every permission SIMLESS asks for, then try to call qa_target and turn on Nearby. The app must explain, not crash.",
+    "locale": "en-IN",
+    "geo": [12.9716, 77.5946],
+    "device": {"name": "Pixel 8, Android 15", "profile": "pixel_8", "android_api": 35, "font_scale": 1.0, "theme": "light"}
+  },
+  {
+    "id": "fatima",
+    "platform": "android",
+    "profile": "Tailor, 50, from Hyderabad, reads Urdu, expects right-to-left screens, larger text.",
+    "goal": "Sign up and save qa_target as a contact, checking that screens mirror right to left.",
+    "locale": "ur-IN",
+    "geo": [17.385, 78.4867],
+    "device": {"name": "Pixel 4, Android 11", "profile": "pixel_4", "android_api": 30, "font_scale": 1.3, "theme": "light"}
+  },
+  {
     "id": "clara",
     "platform": "ios",
     "profile": "Designer, 34, notices every misaligned pixel, refuses location access.",
