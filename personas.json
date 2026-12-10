@@ -259,5 +259,194 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "rohan",
+    "platform": "web",
+    "profile": "College student, 19, chats all day with friends, wants games to play in class breaks.",
+    "goal": "Make an account, find the games and finish a chess game against the computer.",
+    "locale": "en-IN",
+    "geo": [28.6139, 77.209],
+    "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "dark"}
+  },
+  {
+    "id": "neha",
+    "platform": "web",
+    "profile": "Marketing intern, 23, uses dark mode, sends lots of emoji and voice notes.",
+    "goal": "Start a chat with another QA user, send emoji, a voice note and react to messages.",
+    "locale": "hi-IN",
+    "geo": [19.076, 72.8777],
+    "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "dark"}
+  },
+  {
+    "id": "kabir",
+    "platform": "web",
+    "profile": "Software engineer, 28, power user, tries edge cases on purpose.",
+    "goal": "Break sign-up and chat with odd input: very long text, emoji names, spaces, symbols.",
+    "locale": "en-IN",
+    "geo": [12.9716, 77.5946],
+    "device": {"name": "iPhone 15 Pro, Safari (WebKit)", "emulate": "iPhone 15 Pro", "theme": "light"}
+  },
+  {
+    "id": "ananya",
+    "platform": "web",
+    "profile": "Teacher, 35, careful, reads every label before tapping.",
+    "goal": "Create an account, change the theme and call settings, then sign out and back in.",
+    "locale": "en-IN",
+    "geo": [17.385, 78.4867],
+    "device": {"name": "iPhone 14, Safari (WebKit)", "emulate": "iPhone 14", "theme": "light"}
+  },
+  {
+    "id": "sourav",
+    "platform": "web",
+    "profile": "Shop owner, 48, small budget phone, not very good with apps.",
+    "goal": "Make an account and send one message without help.",
+    "locale": "bn-IN",
+    "geo": [22.5726, 88.3639],
+    "device": {"name": "Moto G4, Chrome (Chromium)", "emulate": "Moto G4", "theme": "light"}
+  },
+  {
+    "id": "meera",
+    "platform": "web",
+    "profile": "Retired bank clerk, 64, poor eyesight, needs big clear text.",
+    "goal": "Sign up and talk to the Talklinn AI assistant about what the app can do.",
+    "locale": "en-IN",
+    "geo": [26.9124, 75.7873],
+    "device": {"name": "iPhone 15 Pro Max, Safari (WebKit)", "emulate": "iPhone 15 Pro Max", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "aditya",
+    "platform": "web",
+    "profile": "Gamer, 17, competitive, wants to win at every game on Hard.",
+    "goal": "Play every game against the computer on Hard and see if the computer plays fairly.",
+    "locale": "en-IN",
+    "geo": [26.8467, 80.9462],
+    "device": {"name": "Pixel 5, Chrome (Chromium)", "emulate": "Pixel 5", "theme": "dark"}
+  },
+  {
+    "id": "pooja",
+    "platform": "web",
+    "profile": "Nurse, 31, red-green colour blind, uses the app during night shifts.",
+    "goal": "Check every colour-coded thing (status, games, reactions) is still clear without colour.",
+    "locale": "en-IN",
+    "geo": [18.5204, 73.8567],
+    "device": {"name": "Galaxy S9+, Chrome (Chromium)", "emulate": "Galaxy S9+", "theme": "dark", "color_filter": "deuteranopia"}
+  },
+  {
+    "id": "karthik",
+    "platform": "web",
+    "profile": "Delivery rider, 26, uses the phone one-handed with a tiny screen.",
+    "goal": "Send messages and voice notes one-handed; report anything hard to reach.",
+    "locale": "ta-IN",
+    "geo": [13.0827, 80.2707],
+    "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light"}
+  },
+  {
+    "id": "riya",
+    "platform": "web",
+    "profile": "Designer, 27, notices every misaligned pixel and odd spacing.",
+    "goal": "Look at every screen and theme for layout, spacing and contrast problems.",
+    "locale": "en-IN",
+    "geo": [23.0225, 72.5714],
+    "device": {"name": "iPhone 15, Safari (WebKit)", "emulate": "iPhone 15", "theme": "dark"}
+  },
+  {
+    "id": "manish",
+    "platform": "web",
+    "profile": "Government clerk, 41, slow and suspicious of new apps, gets motion sick.",
+    "goal": "Find out who made the app and whether it is safe, then make an account.",
+    "locale": "hi-IN",
+    "geo": [25.5941, 85.1376],
+    "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "reduce_motion": true}
+  },
+  {
+    "id": "tanvi",
+    "platform": "web",
+    "profile": "Student, 21, uses a tablet in landscape and portrait for study groups.",
+    "goal": "Create a group chat with QA users, rename it and send messages on a tablet.",
+    "locale": "en-IN",
+    "geo": [19.076, 72.8777],
+    "device": {"name": "Galaxy Tab S4, Chrome (Chromium)", "emulate": "Galaxy Tab S4", "theme": "light"}
+  },
+  {
+    "id": "ishaan",
+    "platform": "web",
+    "profile": "School kid, 13, curious, taps everything fast and presses back a lot.",
+    "goal": "Play memory and reflex games and press back in the middle of games and chats.",
+    "locale": "en-IN",
+    "geo": [28.6139, 77.209],
+    "device": {"name": "iPhone 12, Safari (WebKit)", "emulate": "iPhone 12", "theme": "light"}
+  },
+  {
+    "id": "divya",
+    "platform": "web",
+    "profile": "HR manager, 38, blue-yellow colour blind, cares about privacy.",
+    "goal": "Look for privacy settings, who can find you, and how to delete messages.",
+    "locale": "en-IN",
+    "geo": [12.9716, 77.5946],
+    "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "light", "color_filter": "tritanopia"}
+  },
+  {
+    "id": "farhan",
+    "platform": "web",
+    "profile": "Call-centre worker, 30, lives in Dubai, chats with family in India.",
+    "goal": "Make an account, find a QA user and try a voice call and a video call.",
+    "locale": "en-AE",
+    "geo": [25.2048, 55.2708],
+    "device": {"name": "iPhone 14 Pro Max, Safari (WebKit)", "emulate": "iPhone 14 Pro Max", "theme": "dark"}
+  },
+  {
+    "id": "sana",
+    "platform": "web",
+    "profile": "Law student, 24, studies in London, types long careful messages.",
+    "goal": "Write long messages with line breaks, edit text before sending, copy and delete messages.",
+    "locale": "en-GB",
+    "geo": [51.5072, -0.1276],
+    "device": {"name": "iPhone 13 Mini, Safari (WebKit)", "emulate": "iPhone 13 Mini", "theme": "light"}
+  },
+  {
+    "id": "gaurav",
+    "platform": "web",
+    "profile": "Startup founder, 33, always in a hurry, judges an app in one minute.",
+    "goal": "Get from opening the site to a sent message as fast as possible; report every slow step.",
+    "locale": "en-US",
+    "geo": [40.7128, -74.006],
+    "device": {"name": "Pixel 5, Chrome (Chromium)", "emulate": "Pixel 5", "theme": "light"}
+  },
+  {
+    "id": "lakshmi",
+    "platform": "web",
+    "profile": "Homemaker, 52, first smartphone, reads Hindi better than English.",
+    "goal": "Understand the app in Hindi or English, make an account and play a simple game.",
+    "locale": "hi-IN",
+    "geo": [13.0827, 80.2707],
+    "device": {"name": "Galaxy S9+, Chrome (Chromium)", "emulate": "Galaxy S9+", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "vivek",
+    "platform": "web",
+    "profile": "Network engineer, 36, uses a patchy connection and reloads pages often.",
+    "goal": "Reload and go back during sign-up, chats and games; check nothing is lost or duplicated.",
+    "locale": "en-IN",
+    "geo": [17.385, 78.4867],
+    "device": {"name": "iPad Mini, Safari (WebKit)", "emulate": "iPad Mini", "theme": "light"}
+  },
+  {
+    "id": "zoya",
+    "platform": "web",
+    "profile": "Photographer, 29, sends many photos, red colour blind.",
+    "goal": "Send photos in a chat, open them full screen, and check the themes and reactions.",
+    "locale": "en-AU",
+    "geo": [-33.8688, 151.2093],
+    "device": {"name": "iPhone 15 Pro, Safari (WebKit)", "emulate": "iPhone 15 Pro", "theme": "light", "color_filter": "protanopia"}
+  },
+  {
+    "id": "harsh",
+    "platform": "web",
+    "profile": "Accountant, 45, wants the app to be calm and simple, reduced motion on.",
+    "goal": "Use the app for normal chat and check nothing flashes, jumps or moves on its own.",
+    "locale": "gu-IN",
+    "geo": [23.0225, 72.5714],
+    "device": {"name": "Nexus 5, Chrome (Chromium)", "emulate": "Nexus 5", "theme": "light", "reduce_motion": true}
   }
 ]
