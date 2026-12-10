@@ -3,7 +3,7 @@
     "id": "anna",
     "platform": "android",
     "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
-    "goal": "Create an account and set up her first item without help.",
+    "goal": "Create an account, find the test contact qa_target, save it and call it, without help.",
     "locale": "en-GB",
     "geo": [51.5072, -0.1276],
     "device": {"name": "Small phone, Android 11", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "light"}
@@ -12,7 +12,7 @@
     "id": "malik",
     "platform": "android",
     "profile": "Student, 21, skips every text, taps fast, dark mode everywhere.",
-    "goal": "Reach the main feature as fast as possible, skipping optional steps.",
+    "goal": "Get from first launch to a call to qa_target as fast as possible, skipping every optional step.",
     "locale": "en-US",
     "geo": [40.7128, -74.006],
     "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
@@ -39,7 +39,7 @@
     "id": "grace",
     "platform": "android",
     "profile": "Retired nurse, 74, low vision, uses Android's largest font size (200%).",
-    "goal": "Read every screen and complete one task without zooming.",
+    "goal": "Read every screen at 200% text, create an account and place one call to qa_target without zooming.",
     "locale": "en-US",
     "geo": [41.8781, -87.6298],
     "device": {"name": "Pixel 7, Android 14, 200% font", "profile": "pixel_7", "android_api": 34, "font_scale": 2.0, "theme": "light", "increase_contrast": true}
@@ -48,7 +48,7 @@
     "id": "lucia",
     "platform": "android",
     "profile": "Teacher, 47, uses the family tablet, reads Spanish.",
-    "goal": "Use the main feature on the big screen and judge whether the layout uses the space.",
+    "goal": "Use SIMLESS on the tablet: sign up, browse all four tabs and judge whether the layout uses the space.",
     "locale": "es-ES",
     "geo": [40.4168, -3.7038],
     "device": {"name": "Pixel Tablet, Android 14", "profile": "pixel_tablet", "android_api": 34, "font_scale": 1.0, "theme": "light"}
@@ -57,7 +57,7 @@
     "id": "ravi",
     "platform": "android",
     "profile": "Shop owner, 44, reads Hindi, new to apps, careful with every button.",
-    "goal": "Understand what the app is for and finish one task without English.",
+    "goal": "Understand what SIMLESS is for with a Hindi phone, sign up and save qa_target as a contact.",
     "locale": "hi-IN",
     "geo": [28.6139, 77.209],
     "device": {"name": "Small phone, Android 10", "profile": "Nexus 5X", "android_api": 29, "font_scale": 1.15, "theme": "light"}
@@ -84,7 +84,7 @@
     "id": "mehmet",
     "platform": "android",
     "profile": "Engineer, 33, reads Turkish, types names with İ, ş and ğ, tries odd input.",
-    "goal": "Fill every text field with Turkish characters, emoji and very long text.",
+    "goal": "Try odd input everywhere: Turkish letters, emoji and very long text in sign-up, search and contact names.",
     "locale": "tr-TR",
     "geo": [41.0082, 28.9784],
     "device": {"name": "Pixel 8, Android 15", "profile": "pixel_8", "android_api": 35, "font_scale": 1.0, "theme": "dark"}

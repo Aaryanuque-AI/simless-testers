@@ -41,13 +41,39 @@ Web (the site in the phone's browser)
   crashes twice, or after 4 different attempts on the same blocked step.
 - Write everything under `results/<persona>/`. Nothing else.
 
-## What to check (adapt to your app)
-1. First launch and onboarding until the main screen.
+## The app: SIMLESS
+SIMLESS is an Android voice-calling app that needs no SIM card or phone number. People
+create an account (username + password) and get a 9-digit SIMLESS ID. They call each
+other over the internet, or over Bluetooth when nearby and offline. Voice only: no video,
+no chat. It talks to the live server https://simless.piuu.online.
+
+Screens: a first-run Welcome screen, Sign in / Create account, then four tabs:
+Recents (call history), Contacts (search people by username or ID, save contacts),
+Keypad (dial a 9-digit SIMLESS ID), Nearby (offline Bluetooth calling). The account icon
+at the top right opens your profile with your SIMLESS ID. A full-screen call screen has
+mute, speaker and end. After sign-up, a one-time "Let SIMLESS ring anytime" dialog asks
+for background permissions.
+
+Test data rules (this is a live server used by real people):
+- Create exactly ONE account, username `qa_<persona>_<4 random digits>` (for example
+  `qa_anna_4821`), any password of 8+ characters. Never sign in to anyone else's account.
+- The only person you may call is `qa_target` (SIMLESS ID 100 000 001). It is a test account
+  that never answers, so "offline", "no answer" or "not reachable" is the expected result.
+  Never call anyone else. Saving any search result as a contact is fine.
+- The emulator has no Bluetooth: Nearby should explain that clearly, not crash.
+
+## What to check
+1. Welcome screen, then creating your account, until the main tabs.
 2. The persona's goal (personas.json, `goal`).
-3. Layout on THIS device: cut text, buttons hidden by the keyboard, notch or home bar,
-   large text sizes, dark mode contrast.
-4. Error and empty states: no network answer, empty lists, wrong input.
-5. Accessibility: when `screen.py` ends with an `accessibility check` line (controls with no
+3. Find `qa_target` in Contacts by username and by ID, save it, rename it, delete it.
+4. Dial `100000001` on the Keypad and call it. Check the call screen (mute, speaker, end)
+   and that the call then shows in Recents.
+5. Profile sheet: SIMLESS ID shown and copyable, sign out, sign back in.
+6. Layout on THIS device: cut text, buttons hidden by the keyboard, notch or home bar,
+   large text sizes, dark mode contrast, tablet width.
+7. Error and empty states: wrong password, taken username, short password, empty lists,
+   searching for someone who does not exist, odd input (emoji, very long text).
+8. Accessibility: when `screen.py` ends with an `accessibility check` line (controls with no
    name, touch targets under 48 dp / 44 pt), look at those controls on the screenshot. Report
    each kind once, with the screens where you saw it: minor, unless it stops a task.
 
