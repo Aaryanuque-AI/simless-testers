@@ -49,7 +49,7 @@ assistant chat "Talklinn AI" (username `talklinn_ai`).
 
 Test data rules (this is a live server used by real people):
 - Create exactly ONE account: username `qa_<persona>_<4 random digits>` (for example
-  `qa_anna_4821`), name `QA <Persona>`, any password of 8+ characters. Never sign in to
+  `qa_anna_4821`), name `QA <Persona>`, any password of 12+ characters. Never sign in to
   anyone else's account. Sign-up is rate limited: if it says "too many attempts", report
   it, wait about a minute, then try once more.
 - You may only message, call or invite to games: `talklinn_ai`, or other accounts whose
@@ -60,19 +60,28 @@ Test data rules (this is a live server used by real people):
   is expected. Check the call screen controls, then end the call.
 - Do not upload real photos of people; the emulator's default gallery images are fine.
 
+This is a RETEST after fixes. Passwords need at least 10 characters (use 12+). Your browser
+here cannot pick photos from a gallery: skip sending photos, that is not a bug. It also has no
+microphone, so voice notes and calls cannot start: what matters is whether the message you see
+explains that clearly (a raw error such as "Invalid constraint" is a bug).
+
 ## What to check
-1. Creating your account until the Chats list. Wrong password, taken username (try
-   `talklinn_ai`), short password, empty fields.
+1. Creating your account until the Chats list. Are the username and password rules shown
+   before you submit? Wrong password, taken username (try `talklinn_ai`: the error should say
+   the username is taken), short password, empty fields.
 2. The persona's goal (personas.json, `goal`).
-3. Talklinn AI: open it, ask one question about the app, check the answer arrives and the
-   chat behaves (scroll, timestamps, keyboard).
+3. Talklinn AI as a guide: ask it (in your persona's language, max 3 messages) how to do
+   things in the app, for example "how do I send a voice note?", "can I play chess against the
+   computer on Hard?", "how do I delete a message?", "is Talklinn invite-only?". Then CHECK its
+   answer against the real app: follow its steps and report any step that is wrong or missing.
 4. Find another `qa_` user by search, start a chat, send text with emoji and a very long
-   message, react to a message, copy one, delete one (hold to delete). Record a short voice
-   note and discard one.
+   message (does the message box grow so you can read what you typed?), react to a message,
+   copy one, delete one (tap the message, Delete, then confirm). Try to record a voice note.
 5. Games: play one game against the computer to the end (win, lose or draw), then start a
    new one. Try one solo game (memory or reflex).
-6. Settings: change the theme, change the call noise filter, sign out, sign back in, and
-   check your chats and settings are still there.
+6. Settings: can you see every section (Profile, Appearance, Notifications, Calls, Privacy,
+   Account, Help) without hunting? Change the theme, change the call noise filter, sign out
+   (which screen do you land on?), sign back in, and check your chats and settings are still there.
 7. Layout on THIS device: cut text, buttons hidden by the keyboard (does the message box
    stay above it, and is there a gap after the keyboard closes?), notch or home bar, large
    text sizes, dark mode contrast, tablet width.
